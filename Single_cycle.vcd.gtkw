@@ -1,0 +1,101 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon Aug 18 08:26:03 2025
+[*]
+[dumpfile] "C:\Users\PUROHIT ANURAG\OneDrive\Desktop\VERILOG_Program\RISC_V_SINGLE_CORE\Single_cycle.vcd"
+[dumpfile_mtime] "Mon Aug 18 08:09:28 2025"
+[dumpfile_size] 4425
+[savefile] "C:\Users\PUROHIT ANURAG\OneDrive\Desktop\VERILOG_Program\RISC_V_SINGLE_CORE\Single_cycle.vcd.gtkw"
+[timestart] 4
+[size] 1536 793
+[pos] -113 -113
+*-5.750772 12 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] Single_Cycle_tb.
+[treeopen] Single_Cycle_tb.single_cycle_top.
+[sst_width] 197
+[signals_width] 166
+[sst_expanded] 1
+[sst_vpaned_height] 221
+@28
+Single_Cycle_tb.single_cycle_top.P_C.clk
+Single_Cycle_tb.single_cycle_top.P_C.rst
+@800200
+-PC
+@22
+Single_Cycle_tb.single_cycle_top.P_C.PC[31:0]
+Single_Cycle_tb.single_cycle_top.P_C.PC_NEXT[31:0]
+@1000200
+-PC
+@800200
+-Instruction_Mem
+@22
+Single_Cycle_tb.single_cycle_top.instruction_mem.Addr[31:0]
+Single_Cycle_tb.single_cycle_top.instruction_mem.RD[31:0]
+@1000200
+-Instruction_Mem
+@800200
+-PC_Adder
+@22
+Single_Cycle_tb.single_cycle_top.PC_adder.a[31:0]
+Single_Cycle_tb.single_cycle_top.PC_adder.b[31:0]
+Single_Cycle_tb.single_cycle_top.PC_adder.c[31:0]
+@1000200
+-PC_Adder
+@800200
+-Sign_Extend
+@22
+Single_Cycle_tb.single_cycle_top.Sign_Extend.In[31:0]
+Single_Cycle_tb.single_cycle_top.Sign_Extend.Imm_Ext[31:0]
+@1000200
+-Sign_Extend
+@800200
+-ALU
+@200
+-
+@22
+Single_Cycle_tb.single_cycle_top.ALU.A[31:0]
+Single_Cycle_tb.single_cycle_top.ALU.B[31:0]
+Single_Cycle_tb.single_cycle_top.ALU.ALU_OUT[31:0]
+@28
+Single_Cycle_tb.single_cycle_top.ALU.ALUControl[2:0]
+@1000200
+-ALU
+@800200
+-Register_FIle
+@22
+Single_Cycle_tb.single_cycle_top.register_file.A2[4:0]
+Single_Cycle_tb.single_cycle_top.register_file.A1[4:0]
+Single_Cycle_tb.single_cycle_top.register_file.A3[4:0]
+Single_Cycle_tb.single_cycle_top.register_file.RD1[31:0]
+Single_Cycle_tb.single_cycle_top.register_file.RD2[31:0]
+Single_Cycle_tb.single_cycle_top.register_file.WD3[31:0]
+@28
+Single_Cycle_tb.single_cycle_top.register_file.WE3
+@1000200
+-Register_FIle
+@800200
+- Control_Unit
+@28
+Single_Cycle_tb.single_cycle_top.Control_Unit_Top.ALUControl[2:0]
+Single_Cycle_tb.single_cycle_top.Control_Unit_Top.funct3[2:0]
+@22
+Single_Cycle_tb.single_cycle_top.Control_Unit_Top.funct7[6:0]
+@28
+Single_Cycle_tb.single_cycle_top.Control_Unit_Top.ALUOp[1:0]
+Single_Cycle_tb.single_cycle_top.Control_Unit_Top.RegWrite
+@1000200
+- Control_Unit
+@800200
+-Data_Memory
+@22
+Single_Cycle_tb.single_cycle_top.Data_memory.A[31:0]
+Single_Cycle_tb.single_cycle_top.Data_memory.RD[31:0]
+Single_Cycle_tb.single_cycle_top.Data_memory.WD[31:0]
+@29
+Single_Cycle_tb.single_cycle_top.Data_memory.WE
+@200
+-
+@1000200
+-Data_Memory
+[pattern_trace] 1
+[pattern_trace] 0
